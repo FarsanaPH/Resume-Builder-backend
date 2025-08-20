@@ -1,4 +1,4 @@
-# HireHub Backend 
+# Resume Builder Backend 
 
 This is the backend for the **Resume Builder** project, built using **JSON Server**. It provides a mock RESTful API for fast prototyping to simulate resume data management for the frontend.
 
